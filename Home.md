@@ -11,3 +11,9 @@ VisualStudios CLI- https://code.visualstudio.com/docs/?dv=win
 TerraGrunt(Wrappers)-
 
 https://github.comgruntwork-io/terragrunt/releases
+
+
+** Additional Things that may be needed:
+
+Ubuntu Sim/Emulator
+OpenSSH/SSL 
